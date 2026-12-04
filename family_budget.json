@@ -1652,6 +1652,62 @@
       "sum": 110,
       "cat": "Сок",
       "date": "2026-11-28"
+    },
+    {
+      "id": "krcsnhnaq",
+      "type": "expense",
+      "sum": 98,
+      "cat": "Сок ",
+      "date": "2026-11-30"
+    },
+    {
+      "id": "1d35v60yj",
+      "type": "expense",
+      "sum": 71,
+      "cat": "Творог",
+      "date": "2026-11-30"
+    },
+    {
+      "id": "kjm4fmvnl",
+      "type": "expense",
+      "sum": 67,
+      "cat": "Творог",
+      "date": "2026-11-30"
+    },
+    {
+      "id": "3aufbegt5",
+      "type": "expense",
+      "sum": 108,
+      "cat": "Кола",
+      "date": "2026-11-30"
+    },
+    {
+      "id": "49k1clob9",
+      "type": "expense",
+      "sum": 92,
+      "cat": "Гренки",
+      "date": "2026-11-30"
+    },
+    {
+      "id": "0b1enqj5q",
+      "type": "expense",
+      "sum": 34,
+      "cat": "Батон",
+      "date": "2026-11-30"
+    },
+    {
+      "id": "fw56jqevd",
+      "type": "expense",
+      "sum": 137,
+      "cat": "Майонез ",
+      "date": "2026-11-30"
+    },
+    {
+      "id": "2l15k2vsd",
+      "type": "expense",
+      "sum": 105,
+      "cat": "Тесто",
+      "date": "2026-11-30"
     }
   ],
   "goals": [
