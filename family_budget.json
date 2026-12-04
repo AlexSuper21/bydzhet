@@ -1708,6 +1708,34 @@
       "sum": 105,
       "cat": "Тесто",
       "date": "2026-11-30"
+    },
+    {
+      "id": "d767ipcwz",
+      "type": "expense",
+      "sum": 205,
+      "cat": "Перец",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "8eycwhaah",
+      "type": "expense",
+      "sum": 200,
+      "cat": "Фарш",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "nua575ypu",
+      "type": "expense",
+      "sum": 100,
+      "cat": "Шоколад ",
+      "date": "2026-12-02"
+    },
+    {
+      "id": "39o5s6cev",
+      "type": "expense",
+      "sum": 29,
+      "cat": "Батон",
+      "date": "2026-12-02"
     }
   ],
   "goals": [
