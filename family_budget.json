@@ -1,5 +1,5 @@
 {
-  "author": "husband",
+  "author": "wife",
   "txs": [
     {
       "id": "rlagrfa1t",
@@ -1904,6 +1904,13 @@
       "sum": 740,
       "cat": "Картридж 2 шт",
       "date": "2026-12-04"
+    },
+    {
+      "id": "ly3g96zbt",
+      "type": "expense",
+      "date": "2026-12-05",
+      "sum": 1300,
+      "cat": "Кино"
     }
   ],
   "goals": [
